@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Reading Process Portfolio</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <header>
+        <a href="#" class="logo">LVCE</a>
+        <ul>
+            <li><a href ="index.html" class="active">Home</a></li>
+            <li><a href ="responses.html">Responses</a></li>
+            <li><a href ="icare.html">ICare</a></li>
+            <li><a href ="worksheet.html">Worksheet</a></li>
+            <li><a href = "blog.html">Blog</a></li>
+        </ul>
+        </header>
+        <section>
+            <img src="back.png" id="back">
+            <h2 id="text">My Portfolio</h2>
+             <img src="front.png" id="front">
+        </section>
+        <div class="sec" id="sec">
+            <h2>About Me !</h2>
+            <div class="profile-container">
+                <img src = "picofme.png" alt="me" class="profile-pic">
+                <p class="profile-text">
+            Hello! My name is Louise Viviene C. Escalante, an 18-year-old girl BSCSSE major who loves the color pink and everything cute but somehow 
+            has time to create little projects on her own. The hobbies that I enjoy doing in my past time is coding, arts & crafts, photography,
+            writing stories and many other more. This portfolio of mine portrays all the works I've done along the semester and some of my memorable
+            experiences when I went through the course. I'll show most of my proudest works and how each one was a memorable step in my learning student
+            in FEU Tech. Down below if you scroll, you'll see my reflection after going through this course as well as my contact information and more 
+            details of me. I hope you enjoy exploring my work as much as I enjoyed creating it by hand. </p>
+
+            <p>Fun Fact: This was my second major coding project in my learning experience on using html and css to build my website and all I can say is 
+                the experience of building from scratch was worth it even if I was stuck on some issues for days and had no one for help but me. Nonetheless,
+            I'm proud of what I've done! </p>
+                        </div>
+                    </div>
+                </div>
+            <div class="sec contact-section" id="contact">
+                <h2>Contact Me!</h2>
+                <p>Email: louise.escalante18@gmail.com</p>
+                <p>Phone Number: +09275291001</p>
+                <p>Socials</p>
+                <p>Instagram: @viviaelle_</p>
+                <p>Facebook: Louise Escalante</p>
+            </div>
+
+            <div class="sec reflection" id="reflection">
+            <h2>My Reflection towards GED0001</h2>
+            <p>     To be honest, I didn’t expect that this course would be a rollercoaster of emotions. I had high hopes for myself of excelling in 
+                my language skills. I approached every lesson and knew each one with determination but I keep on forgetting the most important 
+                part of literacy is to focus on details. I would spend my hours studying and trying my best trying to understand literal meanings 
+                of the lessons but never deep appreciation for texts. I had it all and knew the expertise of my grammar skills and how to 
+                communicate but never fully saw past the details of the texts. It’s like every word that I read would pass right through and 
+                I never fully understood each background of the texts given. I knew my mistake and I’ve accepted it. Despite all my efforts 
+                of studying, my grades didn’t reflect the amount of work that I put in. At first, this was frustrating and discouraging 
+                because for once in my life, I wasn’t doing the best in specialized English. I knew every meaning of unfamiliar words but I 
+                never took heart of the details behind what is given and why these lessons were given in the first place and to help 
+                strengthen my vocabulary and my reading comprehension. I felt like I had failed, even though I had given my all.<br></p>
+            <p>Looking back, I realized my mistake and how I underlined the true purpose of specialized English. That having high 
+                expectations that I’ll always succeed doesn’t always start that way. Though it irritated me that my grades for the 
+                first time in my life were low, I knew this was only one measure of learning and through this, I was determined to 
+                make it better. I did my best and improved my reading comprehension. Looked deep in every detail of texts and their 
+                meaning. I learned quite a lot of valuable skills in perseverance, time management and asking for help when I need 
+                it. This experience taught me that effort and growth can still happen even if it’s something you’ve known your whole 
+                life. The process itself matters just as much as the outcome.<br></p>
+            <p>Even though my grades didn’t shine through, I feel proud of the progress I’ve made and my love for English grew once 
+                again after all the years of pressuring myself to do better in every word I wrote. I’ve reflected on my deeds and I 
+                want to seek continuous improvement but this time, I want to be open and let go of the pressure that I always held 
+                myself towards this course. I’m motivated to work hard and apply these skills until I’m confident that the persistence 
+                and reflection I’ve done will eventually lead to my success. Not by the high pressure that I always held myself in but 
+                in the flow where I’m just allowed to fully enjoy it.<br></p>
+            </div>
+
+        <script>
+let front = document.getElementById('front');
+let back = document.getElementById('back');
+let text = document.getElementById('text');
+let btn = document.getElementById('btn');
+
+window.addEventListener('scroll', function() {
+    let value = window.scrollY;
+    back.style.top = value * 0.5 + 'px';
+    front.style.top = value * 0 + 'px';
+    text.style.marginLeft = value * 4 + 'px';
+});
+</script>
+    </body>
+</html>
